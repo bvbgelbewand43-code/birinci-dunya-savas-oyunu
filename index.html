@@ -126,7 +126,7 @@ $("canvas").addEventListener("webglcontextlost",function(){bitti=false;window.ce
 <script>
 (function(){
 "use strict";
-var CFG={"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":11731760,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}, dolu=document.getElementById("dolu"), durum=document.getElementById("durum"), son=0;
+var CFG={"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":11747496,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}, dolu=document.getElementById("dolu"), durum=document.getElementById("durum"), son=0;
 var eksik=typeof Engine==="undefined"?["Engine"]:Engine.getMissingFeatures({threads:false});
 if(typeof Engine==="undefined"){window.cepheHata("Oyun dosyası indirilemedi. Bağlantını kontrol et.");return}
 if(eksik.length){window.cepheHata("Bu tarayıcı oyunu açamıyor (WebGL 2 gerekli). Safari ya da Chrome'un güncel sürümünü dene.");return}
@@ -165,7 +165,7 @@ if(!window.CEPHE_KILIT)window.cepheBasla();                                  /* 
 (function(){
 "use strict";
 /* Oyunun verisi parolayla şifrelidir (AES-256-GCM; anahtar PBKDF2-SHA-256 ile paroladan). Parola hiçbir yere gönderilmez. */
-var TUZ="Y2VwaGUtMTkxNC9zaXRlLzE=",TUR=600000,DENEME="k+5wCMM1MgtARFtF83sECsCr2QNcfhjEOpZiAsCYyx75",YER="cephe_anahtar",$=function(i){return document.getElementById(i)},anahtar=null;
+var TUZ="Y2VwaGUtMTkxNC9zaXRlLzE=",TUR=600000,DENEME="bwIwHvQ7x8erVVLnbnH2LTXYzwGV/aXEozPQdXdKhswb",YER="cephe_anahtar",$=function(i){return document.getElementById(i)},anahtar=null;
 function coz64(t){var b=atob(t),a=new Uint8Array(b.length);for(var i=0;i<a.length;i++)a[i]=b.charCodeAt(i);return a}
 function yaz64(a){var t="";a=new Uint8Array(a);for(var i=0;i<a.length;i++)t+=String.fromCharCode(a[i]);return btoa(t)}
 function ac(v,k){return crypto.subtle.decrypt({name:"AES-GCM",iv:v.subarray(0,12)},k,v.subarray(12))}
